@@ -1,0 +1,11 @@
+{
+  "identifier": "default",
+  "description": "Default capability set for the app",
+  "windows": ["main"],
+  "permissions": [
+    "sql:default",
+    "sql:allow-load",
+    "sql:allow-execute",
+    "sql:allow-select"
+  ]
+}
